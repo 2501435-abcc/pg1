@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>体重管理アプリ</title>
+        <link rel="stylesheet" href="css/style.css">
+        <script defer src="js/script.js" type="text/javascript" charset="UTF-8"></script>
+    </head>
+    <body>
+        <h1>体重管理アプリ</h1>
+        <div id="input-area" class="card">
+            <h2>体重記録</h2>
+            <p>日付<br>
+                <input type="date" id="date">
+            </p>
+            <p>体重（kg）<br>
+                <input type="number" id="weight" step="0.1">
+            </p>
+            <button id="record">記録する</button>
+        </div>
+        <hr>
+        <div id="display-area" class="card">
+            <h2>記録一覧</h2>
+            <div id="list">
+                
+            </div>
+        </div>
+    </body>
+</html>
